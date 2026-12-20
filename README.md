@@ -43,3 +43,24 @@ Contributions, suggestions, and improvements from the research community are wel
 ## Licence
 
 This project is intended to support open knowledge sharing. See the repository licence for permitted use and redistribution.
+
+## Repository Resources
+
+This repository provides the following open research resources:
+
+| Resource | Description |
+|---|---|
+| [Qualitative Research Codebook](qualitative_codebook.md) | Guidance on coding, categorisation, and theme development. |
+| [Evidence Extraction Template](data_extraction_template.csv) | Structured template for extracting research evidence. |
+| [Literature Screening Guide](screening_guide.md) | Guidance on systematic literature screening. |
+| [Qualitative Analysis Workflow](analysis_workflow.md) | Step-by-step qualitative research analysis workflow. |
+| [Contribution Guidelines](CONTRIBUTING.md) | Instructions for contributing to the project. |
+| [Code of Conduct](CODE_OF_CONDUCT.md) | Community collaboration standards. |
+
+## Licence
+
+This project is distributed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+## Community Participation
+
+Researchers, students, and public health practitioners are encouraged to explore the resources, provide constructive feedback, and contribute improvements through GitHub issues and pull requests.
