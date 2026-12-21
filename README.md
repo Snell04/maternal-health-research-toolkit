@@ -53,6 +53,8 @@ This repository provides the following open research resources:
 | [Qualitative Analysis Workflow](analysis_workflow.md) | Step-by-step qualitative research analysis workflow. |
 | [Contribution Guidelines](CONTRIBUTING.md) | Instructions for contributing to the project. |
 | [Code of Conduct](CODE_OF_CONDUCT.md) | Community collaboration standards. |
+| [Data Dictionary](data_dictionary.md) | Definitions and guidance for completing the evidence extraction template. |
+| [Worked Example](worked_example.md) | Demonstrates how to apply the toolkit to a hypothetical maternal health study. |
 
 ## Licence
 
