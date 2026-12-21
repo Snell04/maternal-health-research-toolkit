@@ -55,6 +55,7 @@ This repository provides the following open research resources:
 | [Code of Conduct](CODE_OF_CONDUCT.md) | Community collaboration standards. |
 | [Data Dictionary](data_dictionary.md) | Definitions and guidance for completing the evidence extraction template. |
 | [Worked Example](worked_example.md) | Demonstrates how to apply the toolkit to a hypothetical maternal health study. |
+| [Quality Assurance Checklist](quality_assurance_checklist.md) | Checklist for assessing consistency and quality in research processes. |
 
 ## Licence
 
