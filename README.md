@@ -16,7 +16,7 @@ The toolkit focuses on practical resources for evidence synthesis, qualitative r
 
 ## Resources
 
-The repository will contain:
+The repository currently contains the following open research resources:
 
 1. Qualitative research coding framework.
 2. Maternal and perinatal health evidence extraction template.
@@ -40,10 +40,6 @@ The resources are intended for educational and research purposes. They do not re
 
 Contributions, suggestions, and improvements from the research community are welcome. Users are encouraged to propose changes through GitHub issues and pull requests.
 
-## Licence
-
-This project is intended to support open knowledge sharing. See the repository licence for permitted use and redistribution.
-
 ## Repository Resources
 
 This repository provides the following open research resources:
@@ -64,3 +60,15 @@ This project is distributed under the MIT License. See the [LICENSE](LICENSE) fi
 ## Community Participation
 
 Researchers, students, and public health practitioners are encouraged to explore the resources, provide constructive feedback, and contribute improvements through GitHub issues and pull requests.
+
+## Project Status
+
+This is an evolving open-source project. The current resources provide a foundation for evidence synthesis and qualitative research in maternal and perinatal health. Further improvements will be informed by feedback and contributions from researchers, students, and public health practitioners.
+
+## Future Development
+
+Planned improvements include:
+- Expanded examples of qualitative coding and theme development.
+- Additional evidence extraction fields and guidance.
+- Practical resources for maternal and perinatal health research.
+- Contributions from researchers working in different settings.
