@@ -48,6 +48,7 @@ This repository provides the following open research resources:
 |---|---|
 | [Qualitative Research Codebook](qualitative_codebook.md) | Guidance on coding, categorisation, and theme development. |
 | [Evidence Extraction Template](data_extraction_template.csv) | Structured template for extracting research evidence. |
+| [Data Dictionary](data_dictionary.md) | Definitions and guidance for completing the evidence extraction template. |
 | [Literature Screening Guide](screening_guide.md) | Guidance on systematic literature screening. |
 | [Qualitative Analysis Workflow](analysis_workflow.md) | Step-by-step qualitative research analysis workflow. |
 | [Contribution Guidelines](CONTRIBUTING.md) | Instructions for contributing to the project. |
