@@ -16,7 +16,7 @@ The toolkit focuses on practical resources for evidence synthesis, qualitative r
 
 ## Resources
 
-The repository currently contains the following open research resources:
+The repository currently contains the following open research resources: 
 
 1. Qualitative research coding framework.
 2. Maternal and perinatal health evidence extraction template.
